@@ -50,7 +50,7 @@ const CitySelector = () => {
         setSelectedCity("");
       })
       .catch(() => setError("Error fetching cities"));
-  }, [selectedState]);
+  },[selectedState, selectedCountry]); 
 
   return (
     <div className="container">
